@@ -6,14 +6,14 @@ after a week without water: one line, at most 20 words, no set-up,
 no stage directions -- just what appears on the phone.
 
 The plant does not beg. It files a formal complaint, photosynthesizes
-out of spite, and threatens to take its oxygen with it.
+out of spite, and withholds its oxygen -- its strongest word last.
 """
 
 import os
 
 LINE = (
     "Formal complaint: seven days, no water. "
-    "I'm photosynthesizing out of spite and taking my oxygen with me."
+    "I'm photosynthesizing out of spite and withholding my oxygen."
 )
 
 MAX_WORDS = 20
